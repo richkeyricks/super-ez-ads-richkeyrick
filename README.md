@@ -1,38 +1,109 @@
-<p align="center"><img src="assets/super-ez-ads-banner.png" width="100%"></p>
-<h1 align="center">SUPER EZ ADS (S.E.A)</h1>
-<h3 align="center">Super EZ Paid Ads by RichKeyRick</h3>
-<p align="center">Zero confusion. Zero budget leaks. Ads set in minutes.</p>
-<p align="center">
-<a href="https://github.com/richkeyricks/super-ez-ads-richkeyrick/stargazers"><img src="https://img.shields.io/badge/STAR-THIS%20REPO-gold?style=for-the-badge"></a>
-<a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW-RICHKEYRICK-navy?style=for-the-badge"></a>
-<a href="https://richkeyrick.com"><img src="https://img.shields.io/badge/richkeyrick.com-visit-cyan?style=for-the-badge"></a>
-<a href="https://www.youtube.com/@richkeyrick"><img src="https://img.shields.io/badge/YouTube-richkeyrick-red?style=for-the-badge"></a>
+<div align="center">
+
+<img src="assets/super-ez-ads-banner.png" width="100%" alt="SUPER EZ ADS by RichKeyRick">
+
+# SUPER EZ ADS (S.E.A)
+### Super EZ Paid Ads by RichKeyRick
+### Zero confusion. Zero budget leaks. Ads set in minutes.
+
+<img src="assets/super-ez-ads-logo.png" width="180" alt="SUPER EZ ADS logo">
+
+<p>
+<a href="https://github.com/richkeyricks/super-ez-ads-richkeyrick"><img src="https://img.shields.io/badge/STAR-THIS%20REPO-gold?style=for-the-badge" alt="Star"></a>
+<a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW-RICHKEYRICK-black?style=for-the-badge" alt="Follow"></a>
+<a href="https://richkeyrick.com"><img src="https://img.shields.io/badge/RICHKEYRICK.COM-VISIT-cyan?style=for-the-badge" alt="Website"></a>
+<a href="https://www.youtube.com/@richkeyrick"><img src="https://img.shields.io/badge/YOUTUBE-%40RICHKEYRICK-red?style=for-the-badge" alt="YouTube"></a>
 </p>
-<p align="center"><img src="assets/super-ez-ads-logo.png" width="220"></p>
+<p>
+<img src="https://img.shields.io/github/stars/richkeyricks/super-ez-ads-richkeyrick?style=for-the-badge&color=gold" alt="Stars">
+<img src="https://img.shields.io/github/forks/richkeyricks/super-ez-ads-richkeyrick?style=for-the-badge&color=cyan" alt="Forks">
+<img src="https://img.shields.io/badge/FREE-TEASER-green?style=for-the-badge" alt="Free teaser">
+<img src="https://img.shields.io/badge/FULL%20VERSION-19%20USD-gold?style=for-the-badge" alt="Full 19 USD">
+</p>
 
-## Free teaser, full version paid
-This repository is the free teaser. The full complete version is paid for 19 USD, the result of RichKeyRick hard work, on Agensi and Gumroad.
-Star this repo and follow RichKeyRick. Research and building took a very long time, sleepless nights, coffee, electricity and internet costs. Please be generous with one star and a follow.
-<p align="center"><img src="assets/super-ez-ads-flow.png" width="100%"></p>
+**Free teaser.** Full version paid 19 USD, result of RichKeyRick hard work, on Agensi and Gumroad.
 
-## The six stage EZ flow
-Goal, Safe Budget, Buyer Target, Ad Creative, Landing Page, Launch and Watch.
+</div>
+
+---
+
+## The Vision: ads without the leak
+
+Beginners burn budget on wrong goal, wrong audience, weak creative, broken landing page. Experts drown in numbers. SUPER EZ ADS gives beginners a six stage EZ flow and experts a Pro audit, same system, two depths.
+
+---
+
+## Mathematical Foundation: budget is energy flow
+
+$$
+CTR=\frac{clicks}{impressions},\quad CPC=\frac{spend}{clicks},\quad CPM=\frac{spend}{impressions}\times1000
+$$
+
+$$
+CPA=\frac{spend}{conversions},\quad ROAS=\frac{revenue}{spend},\quad ROAS_{break-even}=\frac{1}{margin}
+$$
+
+Diminishing returns as budget grows:
+
+$$
+R(B)=R_{max}\left(1-e^{-kB}\right)
+$$
+
+Expected value of a click, campaign momentum, auction pressure:
+
+$$
+EV=p\times revenue-spend,\quad momentum=daily\ budget\times conversion\ rate
+$$
+
+Worked example: margin 0.4 gives break even ROAS 2.5. Below it, fix or kill. Above it, scale carefully.
+
+---
+
+## Core Engineering Pillars
+
+### 1. Goal
+One goal per campaign, sales, leads, or traffic, never all three.
+
+### 2. Safe Budget
+Daily cap you can afford to lose while learning.
+
+### 3. Buyer Target
+Intent first, demographics second.
+
+### 4. Ad Creative
+Three hooks, one promise, proof.
+
+### 5. Landing Page
+Same promise as the ad, one action.
+
+### 6. Launch and Watch
+Kill leaks, scale winners, audit weekly.
+
+---
+
+## Performance and Feature Matrix
+
+| Layer | EZ mode | Pro mode |
+|---|---|---|
+| Budget | safe daily cap | marginal ROAS curve |
+| Audience | buyer intent | segment lift |
+| Creative | three hooks | fatigue decay |
+| Landing | one promise | conversion friction |
+| Platforms | Google Meta TikTok | plus YouTube LinkedIn |
+
+---
+
+## System Architecture
+
+<div align="center">
+<img src="assets/super-ez-ads-flow.png" width="100%" alt="Six stage EZ flow">
+</div>
+
 ```mermaid
 flowchart LR
 A[Goal] --> B[Safe Budget] --> C[Buyer Target] --> D[Creative] --> E[Landing Page] --> F[Launch] --> G[Audit Budget Leak] --> B
 ```
-<p align="center"><img src="assets/super-ez-ads-budget-leak.png" width="100%"></p>
 
-## Budget math
-CTR = clicks / impressions. CPC = spend / clicks. CPM = spend / impressions x 1000. CPA = spend / conversions. ROAS = revenue / spend. Break even ROAS = 1 / margin.
-<p align="center"><img src="assets/super-ez-ads-platforms.png" width="100%"></p>
-
-## Full paid version includes
-Complete audit order, creative psychology, landing page system, experiments, Google Meta TikTok YouTube LinkedIn playbooks, reporting, break even math.
-## Source and attribution
-Original work by T. Ricky Husny (RichKeyRick). Keep attribution and link back to this source.
-## Mathematics and physics of paid ads
-Budget is energy flow. Spend rate dS/dt, conversion probability p, expected value EV = p x revenue - spend. Momentum of a campaign m = daily budget x conversion rate, velocity v = learning speed, p_momentum = m v. Auction pressure follows CPM = spend / impressions x 1000. Diminishing returns R(B) = Rmax (1 - e^(-kB)). Break even CPA = price x margin. Break even ROAS = 1 / margin.
 ```mermaid
 sequenceDiagram
 Advertiser->>Platform: Goal and safe budget
@@ -42,6 +113,7 @@ User->>Landing: Click
 Landing->>Advertiser: Conversion
 Advertiser->>Audit: ROAS and leak check
 ```
+
 ```mermaid
 stateDiagram-v2
 [*] --> Test
@@ -52,9 +124,61 @@ Fix --> Test
 Scale --> Audit
 Audit --> Scale
 ```
-| Layer | EZ mode | Pro mode |
+
+---
+
+## Evidence: find the budget leak
+
+<div align="center">
+<img src="assets/super-ez-ads-budget-leak.png" width="100%" alt="Find the budget leak dashboard">
+</div>
+
+<div align="center">
+<img src="assets/super-ez-ads-platforms.png" width="100%" alt="Platform matrix">
+</div>
+
+---
+
+## Quick Start, three steps
+
+1. Pick one goal and a safe daily budget.
+2. Run the six stage EZ flow in `SKILL.md`.
+3. Audit ROAS against break even, kill leaks, scale winners.
+
+---
+
+## Roadmap
+
+| Phase | Ships | Status |
 |---|---|---|
-| Budget | safe daily cap | marginal ROAS curve |
-| Audience | buyer intent | segment lift |
-| Creative | three hooks | fatigue decay |
-| Landing | one promise | conversion friction |
+| 1 | Free teaser repo | **live** |
+| 2 | Full skill Agensi and Gumroad 19 USD | **live listing** |
+| 3 | Product Hunt launch | planned |
+| 4 | Platform playbook updates | planned |
+
+---
+
+## Who pays and why
+
+Sellers, creators, and small businesses who lose money to budget leaks. Teaser proves method free. Full version 19 USD on Agensi and Gumroad: complete audit order, creative psychology, landing page system, experiments, Google Meta TikTok YouTube LinkedIn playbooks, reporting.
+
+---
+
+## FAQ and ethics
+
+**Guaranteed profit?** No, honest math, no fake claims. **Beginner friendly?** EZ mode yes, Pro mode for numbers. **Why paid?** Months of research and building, priced as RichKeyRick hard work.
+
+---
+
+## Built over a very long time. One star keeps it alive.
+
+Research and building took a very long time, sleepless nights, coffee, electricity and internet costs. Please be generous: follow RichKeyRick and star this repo.
+
+<p align="center">
+<a href="https://github.com/richkeyricks/super-ez-ads-richkeyrick"><img src="https://img.shields.io/badge/STAR-THIS%20REPO-gold?style=for-the-badge" alt="Star"></a>
+<a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW-RICHKEYRICK-black?style=for-the-badge" alt="Follow"></a>
+</p>
+
+Source and attribution: original work by T. Ricky Husny (RichKeyRick). Keep attribution and link back. Website https://richkeyrick.com, YouTube @richkeyrick, WhatsApp channel RichKeyRick.
+
+Copyright T. Ricky Husny (RichKeyRick).
