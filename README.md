@@ -25,6 +25,8 @@
 
 </div>
 
+<p align="center"><a href="https://github.com/richkeyricks/super-ez-ads-richkeyrick"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-this-repo.webp" width="72%" alt="Star this repo"></a></p>
+
 ---
 
 ## The Vision: ads without the leak
@@ -178,6 +180,8 @@ Research and building took a very long time, sleepless nights, coffee, electrici
 <a href="https://github.com/richkeyricks/super-ez-ads-richkeyrick"><img src="https://img.shields.io/badge/STAR-THIS%20REPO-gold?style=for-the-badge" alt="Star"></a>
 <a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/FOLLOW-RICHKEYRICK-black?style=for-the-badge" alt="Follow"></a>
 </p>
+
+<p align="center"><a href="https://github.com/richkeyricks/super-ez-ads-richkeyrick"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-months-of-nights.webp" width="72%" alt="Months of sleepless nights, one star"></a></p>
 
 Source and attribution: original work by T. Ricky Husny (RichKeyRick). Keep attribution and link back. Website https://richkeyrick.com, YouTube @richkeyrick, WhatsApp channel RichKeyRick.
 
