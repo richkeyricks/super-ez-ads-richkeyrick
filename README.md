@@ -27,3 +27,30 @@ CTR = clicks / impressions. CPC = spend / clicks. CPM = spend / impressions x 10
 Complete audit order, creative psychology, landing page system, experiments, Google Meta TikTok YouTube LinkedIn playbooks, reporting, break even math.
 ## Source and attribution
 Original work by T. Ricky Husny (RichKeyRick). Keep attribution and link back to this source.
+## Mathematics and physics of paid ads
+Budget is energy flow. Spend rate dS/dt, conversion probability p, expected value EV = p x revenue - spend. Momentum of a campaign m = daily budget x conversion rate, velocity v = learning speed, p_momentum = m v. Auction pressure follows CPM = spend / impressions x 1000. Diminishing returns R(B) = Rmax (1 - e^(-kB)). Break even CPA = price x margin. Break even ROAS = 1 / margin.
+```mermaid
+sequenceDiagram
+Advertiser->>Platform: Goal and safe budget
+Platform->>Auction: Impressions
+Auction->>User: Ad creative
+User->>Landing: Click
+Landing->>Advertiser: Conversion
+Advertiser->>Audit: ROAS and leak check
+```
+```mermaid
+stateDiagram-v2
+[*] --> Test
+Test --> Learn
+Learn --> Scale: ROAS above break even
+Learn --> Fix: budget leak
+Fix --> Test
+Scale --> Audit
+Audit --> Scale
+```
+| Layer | EZ mode | Pro mode |
+|---|---|---|
+| Budget | safe daily cap | marginal ROAS curve |
+| Audience | buyer intent | segment lift |
+| Creative | three hooks | fatigue decay |
+| Landing | one promise | conversion friction |
