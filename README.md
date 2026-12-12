@@ -32,6 +32,7 @@
 <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT">
 </p>
 
+<p align="center"><a href="https://fazier.com"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" alt="Launched on Fazier"></a></p>
 **Free teaser.** Full version paid 19 USD, result of RichKeyRick hard work, on Agensi and Gumroad.
 
 </div>
